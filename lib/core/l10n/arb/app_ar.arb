@@ -1,6 +1,6 @@
 {
   "@@locale": "ar",
-  "appName": "تيرف ميت",
+  "appName": "فيلدو",
   "tagline": "اعثر. احجز. العب.",
   "welcomeBack": "أهلاً بعودتك",
   "signInSubtitle": "سجّل الدخول لحجز الملاعب والانضمام إلى المباريات",
@@ -16,7 +16,7 @@
   "signInFailed": "فشل تسجيل الدخول. حاول مرة أخرى.",
   "language": "English",
   "homePlaceholder": "الرئيسية – في الصفحة القادمة",
-  "createAccountTitle": "انضم إلى تيرف ميت",
+  "createAccountTitle": "انضم إلى فيلدو",
   "createAccountSubtitle": "أنشئ ملفك كلاعب في دقيقة",
   "fullName": "الاسم الكامل",
   "confirmPassword": "تأكيد كلمة المرور",

@@ -9,7 +9,7 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get appName => 'تيرف ميت';
+  String get appName => 'فيلدو';
 
   @override
   String get tagline => 'اعثر. احجز. العب.';
@@ -58,7 +58,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get homePlaceholder => 'الرئيسية – في الصفحة القادمة';
 
   @override
-  String get createAccountTitle => 'انضم إلى تيرف ميت';
+  String get createAccountTitle => 'انضم إلى فيلدو';
 
   @override
   String get createAccountSubtitle => 'أنشئ ملفك كلاعب في دقيقة';
