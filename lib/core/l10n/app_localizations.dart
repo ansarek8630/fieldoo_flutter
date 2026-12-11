@@ -655,6 +655,90 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This chat is no longer available'**
   String get chatNotFound;
+
+  /// No description provided for @profileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My profile'**
+  String get profileTitle;
+
+  /// No description provided for @statMatches.
+  ///
+  /// In en, this message translates to:
+  /// **'Matches'**
+  String get statMatches;
+
+  /// No description provided for @statGoals.
+  ///
+  /// In en, this message translates to:
+  /// **'Goals'**
+  String get statGoals;
+
+  /// No description provided for @statWinRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Win rate'**
+  String get statWinRate;
+
+  /// No description provided for @positionGoalkeeper.
+  ///
+  /// In en, this message translates to:
+  /// **'Goalkeeper'**
+  String get positionGoalkeeper;
+
+  /// No description provided for @positionDefender.
+  ///
+  /// In en, this message translates to:
+  /// **'Defender'**
+  String get positionDefender;
+
+  /// No description provided for @positionMidfielder.
+  ///
+  /// In en, this message translates to:
+  /// **'Midfielder'**
+  String get positionMidfielder;
+
+  /// No description provided for @positionForward.
+  ///
+  /// In en, this message translates to:
+  /// **'Forward'**
+  String get positionForward;
+
+  /// No description provided for @memberSince.
+  ///
+  /// In en, this message translates to:
+  /// **'Member since {date}'**
+  String memberSince(String date);
+
+  /// No description provided for @languageSetting.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get languageSetting;
+
+  /// No description provided for @signOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out'**
+  String get signOut;
+
+  /// No description provided for @signOutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out?'**
+  String get signOutTitle;
+
+  /// No description provided for @signOutBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You will need to sign in again to book turfs and join matches.'**
+  String get signOutBody;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
 }
 
 class _AppLocalizationsDelegate

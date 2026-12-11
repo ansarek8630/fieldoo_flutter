@@ -92,5 +92,19 @@
   "membersCount": "{count, plural, =1{لاعب واحد} =2{لاعبان} few{{count} لاعبين} other{{count} لاعباً}}",
   "messageSendFailed": "لم يتم إرسال الرسالة. حاول مرة أخرى.",
   "noMessagesYet": "ألقِ التحية على زملائك 👋",
-  "chatNotFound": "هذه المحادثة لم تعد متاحة"
+  "chatNotFound": "هذه المحادثة لم تعد متاحة",
+  "profileTitle": "حسابي",
+  "statMatches": "المباريات",
+  "statGoals": "الأهداف",
+  "statWinRate": "نسبة الفوز",
+  "positionGoalkeeper": "حارس مرمى",
+  "positionDefender": "مدافع",
+  "positionMidfielder": "لاعب وسط",
+  "positionForward": "مهاجم",
+  "memberSince": "عضو منذ {date}",
+  "languageSetting": "اللغة",
+  "signOut": "تسجيل الخروج",
+  "signOutTitle": "تسجيل الخروج؟",
+  "signOutBody": "ستحتاج إلى تسجيل الدخول مرة أخرى لحجز الملاعب والانضمام إلى المباريات.",
+  "cancel": "إلغاء"
 }

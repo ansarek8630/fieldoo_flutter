@@ -323,4 +323,49 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get chatNotFound => 'This chat is no longer available';
+
+  @override
+  String get profileTitle => 'My profile';
+
+  @override
+  String get statMatches => 'Matches';
+
+  @override
+  String get statGoals => 'Goals';
+
+  @override
+  String get statWinRate => 'Win rate';
+
+  @override
+  String get positionGoalkeeper => 'Goalkeeper';
+
+  @override
+  String get positionDefender => 'Defender';
+
+  @override
+  String get positionMidfielder => 'Midfielder';
+
+  @override
+  String get positionForward => 'Forward';
+
+  @override
+  String memberSince(String date) {
+    return 'Member since $date';
+  }
+
+  @override
+  String get languageSetting => 'Language';
+
+  @override
+  String get signOut => 'Sign out';
+
+  @override
+  String get signOutTitle => 'Sign out?';
+
+  @override
+  String get signOutBody =>
+      'You will need to sign in again to book turfs and join matches.';
+
+  @override
+  String get cancel => 'Cancel';
 }

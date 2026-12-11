@@ -329,4 +329,49 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get chatNotFound => 'هذه المحادثة لم تعد متاحة';
+
+  @override
+  String get profileTitle => 'حسابي';
+
+  @override
+  String get statMatches => 'المباريات';
+
+  @override
+  String get statGoals => 'الأهداف';
+
+  @override
+  String get statWinRate => 'نسبة الفوز';
+
+  @override
+  String get positionGoalkeeper => 'حارس مرمى';
+
+  @override
+  String get positionDefender => 'مدافع';
+
+  @override
+  String get positionMidfielder => 'لاعب وسط';
+
+  @override
+  String get positionForward => 'مهاجم';
+
+  @override
+  String memberSince(String date) {
+    return 'عضو منذ $date';
+  }
+
+  @override
+  String get languageSetting => 'اللغة';
+
+  @override
+  String get signOut => 'تسجيل الخروج';
+
+  @override
+  String get signOutTitle => 'تسجيل الخروج؟';
+
+  @override
+  String get signOutBody =>
+      'ستحتاج إلى تسجيل الدخول مرة أخرى لحجز الملاعب والانضمام إلى المباريات.';
+
+  @override
+  String get cancel => 'إلغاء';
 }

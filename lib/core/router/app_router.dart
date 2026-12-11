@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../features/auth/presentation/pages/sign_in_page.dart';
@@ -7,12 +6,11 @@ import '../../features/booking/presentation/pages/booking_page.dart';
 import '../../features/chat/presentation/pages/chat_list_page.dart';
 import '../../features/chat/presentation/pages/chat_room_page.dart';
 import '../../features/matches/presentation/pages/matches_page.dart';
+import '../../features/profile/presentation/pages/profile_page.dart';
 import '../../features/shell/presentation/app_shell.dart';
 import '../../features/splash/presentation/splash_page.dart';
 import '../../features/turfs/presentation/pages/turf_details_page.dart';
 import '../../features/turfs/presentation/pages/turf_list_page.dart';
-import '../extensions/context_x.dart';
-import '../widgets/coming_soon_view.dart';
 
 final routerProvider = Provider<GoRouter>((ref) => GoRouter(
       initialLocation: '/splash',
@@ -47,11 +45,7 @@ final routerProvider = Provider<GoRouter>((ref) => GoRouter(
               GoRoute(path: '/chat', builder: (_, __) => const ChatListPage()),
             ]),
             StatefulShellBranch(routes: [
-              GoRoute(
-                path: '/profile',
-                builder: (c, __) =>
-                    ComingSoonView(title: c.l10n!.tabProfile, icon: Icons.person),
-              ),
+              GoRoute(path: '/profile', builder: (_, __) => const ProfilePage()),
             ]),
           ],
         ),

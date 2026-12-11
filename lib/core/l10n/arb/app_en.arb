@@ -167,5 +167,26 @@
   },
   "messageSendFailed": "Message not sent. Please try again.",
   "noMessagesYet": "Say hi to your teammates 👋",
-  "chatNotFound": "This chat is no longer available"
+  "chatNotFound": "This chat is no longer available",
+  "profileTitle": "My profile",
+  "statMatches": "Matches",
+  "statGoals": "Goals",
+  "statWinRate": "Win rate",
+  "positionGoalkeeper": "Goalkeeper",
+  "positionDefender": "Defender",
+  "positionMidfielder": "Midfielder",
+  "positionForward": "Forward",
+  "memberSince": "Member since {date}",
+  "@memberSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "languageSetting": "Language",
+  "signOut": "Sign out",
+  "signOutTitle": "Sign out?",
+  "signOutBody": "You will need to sign in again to book turfs and join matches.",
+  "cancel": "Cancel"
 }
