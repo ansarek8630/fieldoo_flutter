@@ -10,9 +10,9 @@ class FieldooApp extends ConsumerWidget {
   const FieldooApp({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {     
+  Widget build(BuildContext context, WidgetRef ref) {
     return MaterialApp.router(
-      title: 'TurfMate',
+      title: 'Fieldoo',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
       routerConfig: ref.watch(routerProvider),

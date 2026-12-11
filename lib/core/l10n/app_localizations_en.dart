@@ -9,7 +9,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appName => 'TurfMate';
+  String get appName => 'Fieldoo';
 
   @override
   String get tagline => 'Find. Book. Play.';
@@ -57,7 +57,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homePlaceholder => 'Home – coming in the next page';
 
   @override
-  String get createAccountTitle => 'Join TurfMate';
+  String get createAccountTitle => 'Join Fieldoo';
 
   @override
   String get createAccountSubtitle => 'Create your player profile in a minute';

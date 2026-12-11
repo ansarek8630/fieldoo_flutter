@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appName": "TurfMate",
+  "appName": "Fieldoo",
   "tagline": "Find. Book. Play.",
   "welcomeBack": "Welcome back",
   "signInSubtitle": "Sign in to book turfs and join matches",
@@ -16,7 +16,7 @@
   "signInFailed": "Sign in failed. Please try again.",
   "language": "العربية",
   "homePlaceholder": "Home – coming in the next page",
-  "createAccountTitle": "Join TurfMate",
+  "createAccountTitle": "Join Fieldoo",
   "createAccountSubtitle": "Create your player profile in a minute",
   "fullName": "Full name",
   "confirmPassword": "Confirm password",

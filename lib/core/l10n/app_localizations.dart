@@ -101,7 +101,7 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In en, this message translates to:
-  /// **'TurfMate'**
+  /// **'Fieldoo'**
   String get appName;
 
   /// No description provided for @tagline.
@@ -197,7 +197,7 @@ abstract class AppLocalizations {
   /// No description provided for @createAccountTitle.
   ///
   /// In en, this message translates to:
-  /// **'Join TurfMate'**
+  /// **'Join Fieldoo'**
   String get createAccountTitle;
 
   /// No description provided for @createAccountSubtitle.
